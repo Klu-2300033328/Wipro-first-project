@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Student Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-body">
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+
+  <main class="auth-shell">
+    <section class="auth-intro">
+      <span class="badge">Campus Portal</span>
+      <h1>Student Management</h1>
+      <p class="sub">Everyone enrolled on campus, in one place. Sign in to view student records, track GPAs, and manage
+        courses.</p>
+      <ul class="highlights">
+        <li><i class="dot" style="background:var(--amber)"></i>Live roster search and course filters</li>
+        <li><i class="dot" style="background:var(--mint)"></i>Instant GPA overview and honours tracking</li>
+        <li><i class="dot" style="background:#a5b4ff"></i>Add, edit, and organize enrollments cleanly</li>
+      </ul>
+    </section>
+
+    <section class="auth-card">
+      <div class="tabs" role="tablist" aria-label="Authentication mode">
+        <button type="button" class="tab active" id="tabLogin" role="tab" aria-selected="true">Sign in</button>
+        <button type="button" class="tab" id="tabRegister" role="tab" aria-selected="false">Create account</button>
+      </div>
+
+      <div class="auth-alert" id="authAlert" role="alert" hidden></div>
+
+      <form id="loginForm" novalidate>
+        <div class="stack">
+          <label>Email address
+            <input name="email" type="email" autocomplete="email" placeholder="you@campus.edu" required>
+            <small></small>
+          </label>
+          <label>Password
+            <div class="pw-wrap">
+              <input name="password" type="password" autocomplete="current-password" placeholder="Enter your password"
+                required>
+              <button type="button" class="pw-toggle" data-toggle aria-label="Show password">Show</button>
+            </div>
+            <small></small>
+          </label>
+        </div>
+        <button type="submit" class="btn primary full" id="loginBtn">Sign in</button>
+
+        <div class="demo-box">
+          <div>
+            <strong>Demo admin account</strong>
+            <span>admin@campus.edu · admin123</span>
+          </div>
+          <button type="button" class="btn ghost small" id="fillDemo">Use demo</button>
+        </div>
+      </form>
+
+      <form id="registerForm" novalidate hidden>
+        <div class="stack">
+          <label>Full name
+            <input name="fullName" type="text" autocomplete="name" placeholder="Ananya Reddy" required>
+            <small></small>
+          </label>
+          <label>Email address
+            <input name="email" type="email" autocomplete="email" placeholder="you@campus.edu" required>
+            <small></small>
+          </label>
+          <label>Password
+            <div class="pw-wrap">
+              <input name="password" type="password" autocomplete="new-password" placeholder="At least 6 characters"
+                required>
+              <button type="button" class="pw-toggle" data-toggle aria-label="Show password">Show</button>
+            </div>
+            <small></small>
+          </label>
+        </div>
+        <button type="submit" class="btn primary full" id="registerBtn">Create account</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+
+</html>
