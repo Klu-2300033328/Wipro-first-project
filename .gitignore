@@ -1,0 +1,18 @@
+# Build & database outputs
+target/
+data/
+*.mv.db
+*.trace.db
+*.log
+
+# Eclipse / STS / IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
